@@ -1,5 +1,5 @@
 # JDip
-JDip is an online web portal for your needs.
+JDip is an online web portal for your needs. (we need a new name)
 
 ## The Plan
 
@@ -7,7 +7,6 @@ We will use some of the original components to create a new web portal.
 NOTE: The original component will be marked with a tribute to Uncle J. 
 
 Features:
-
 
 New Code                                       | Recycled Original Code                         
 ---------------------------------------------- | ------------------------------------------------
@@ -29,21 +28,3 @@ Other stuff (Image generator, etc.)            | Fun Page
 3. Organize the "new" folder into the planned file tree below...
 4. Start writing code, pulling features from the "old" section
 5. Finalize code
-
-### Planned File Tree
-
-    | Lfils/JDip/
-    |  | index.html
-    |  | .htaccess
-    |  | games/
-    |  | news/
-    |  | weather/
-    |  | files/
-    |  |  | media/
-    |  |  | scripts/
-    |  |  | css/
-    |  |  | components/
-    |  |  | oldsite/
-
-## IMPORTANT
-Some portions of the original code have been exempted from the repository because they contain confidential information.
