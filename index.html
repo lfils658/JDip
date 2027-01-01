@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,13 +7,15 @@
     <link href="./files/css/bootstrap.min.css" rel="stylesheet">
     <style>
       #main-search {
-        display: block;
-        margin: auto;
-        text-align: center;
-        padding: 0;
+        #main-search {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
         border: 0 solid;
         width: 50vw;
         min-width: 338px;
+        }
     </style>
   </head>
   <body>
@@ -61,12 +63,23 @@
             <button class="btn btn-secondary my-2 my-sm-0" type="submit">🔍</button>
       </form>
       <br>
-      Discover: <a href="/news/"><span class="chip theme-primary">News</span></a><a href="/weather/"><span class="chip theme-primary">Weather</span></a><a href="/games/"><span class="chip theme-primary">Games</span></a>
+      Discover: <a href="./news/"><span class="chip theme-primary">News</span></a><a href="./weather/"><span class="chip theme-primary">Weather</span></a><a href="./games/"><span class="chip theme-primary">Games</span></a>
       
 
     </div>
-    
-
+        <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+            <p class="col-md-4 mb-0 text-body-secondary">&copy; 2026 JDIP</p>
+            <a href="/" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> </a>
+            <ul class="nav col-md-4 justify-content-end">
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
+                <li class="nav-item"><a href="./news/" class="nav-link px-2 text-body-secondary">News</a></li>
+                <li class="nav-item"><a href="./weather/" class="nav-link px-2 text-body-secondary">Weather</a></li>
+                <li class="nav-item"><a href="./games/" class="nav-link px-2 text-body-secondary">Games</a></li>
+                <li class="nav-item"><a href="./about/" class="nav-link px-2 text-body-secondary">About</a></li>
+            </ul>
+        </footer>
+    </div>
     <div class="container">
         <h1 class="mt-5">Welcome to JDIP!</h1>
         <p class="lead">Your one-stop destination for news, weather updates, games, and fun!</p>
