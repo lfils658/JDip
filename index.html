@@ -4,7 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Aloha! | JDIP</title>
-    <link href="./files/css/bootstrap.css" rel="stylesheet">
+    <link href="./files/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      #main-search {
+        display: block;
+        margin: auto;
+        text-align: center;
+        padding: 0;
+        border: 0 solid;
+        width: 50vw;
+        min-width: 338px;
+    </style>
   </head>
   <body>
     <!--
@@ -45,6 +55,16 @@
         </div>
     </div>
     </nav>-->
+    <div id="main-search" class="container">
+      <form class="d-flex" method="get" action="https://www.google.com/search">
+            <input class="form-control me-sm-2" type="text" name="q" size="" value="" placeholder="Placeholder Google Search">
+            <button class="btn btn-secondary my-2 my-sm-0" type="submit">🔍</button>
+      </form>
+      <br>
+      Discover: <a href="/news/"><span class="chip theme-primary">News</span></a><a href="/weather/"><span class="chip theme-primary">Weather</span></a><a href="/games/"><span class="chip theme-primary">Games</span></a>
+      
+
+    </div>
     
 
     <div class="container">
