@@ -7,10 +7,6 @@
     <link href="./files/css/bootstrap.min.css" rel="stylesheet">
     <style>
       #main-search {
-        position: fixed;
-        top: auto;
-        left: auto;
-        z-index: 2;
         width: 50vw;
         min-width: 338px;
         }
@@ -55,18 +51,19 @@
         </div>
     </div>
     </nav>-->
-    <div id="main-search" class="container">
-      <form class="d-flex" method="get" action="https://www.google.com/search">
-            <input class="form-control me-sm-2" type="text" name="q" size="" value="" placeholder="Placeholder Google Search">
-            <button class="btn btn-secondary my-2 my-sm-0" type="submit">🔍</button>
-      </form>
-      <br>
-      Discover: <a href="./news/"><span class="chip theme-primary">News</span></a><a href="./weather/"><span class="chip theme-primary">Weather</span></a><a href="./games/"><span class="chip theme-primary">Games</span></a>
-      
+    <div id="main-search" class="container min-vh-10">
+      <div class="d-flex justify-content-center align-items-center">
+        <form class="d-flex" method="get" action="https://www.google.com/search">
+              <input class="form-control me-sm-2" type="text" name="q" size="" value="" placeholder="Placeholder Google Search">
+              <button class="btn btn-secondary my-2 my-sm-0" type="submit">🔍</button>
+        </form>
+        <br>
+        Discover: <a href="./news/"><span class="chip theme-primary">News</span></a><a href="./weather/"><span class="chip theme-primary">Weather</span></a><a href="./games/"><span class="chip theme-primary">Games</span></a>
+      </div>
 
     </div>
-        <div class="container">
-        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+        <div class="container min-vh-100">
+        <footer class="d-flex flex-wrap mt-auto justify-content-between align-items-center py-3 my-4 border-top">
             <p class="col-md-4 mb-0 text-body-secondary">&copy; 2026 JDIP</p>
             <a href="/" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> </a>
             <ul class="nav col-md-4 justify-content-end">
