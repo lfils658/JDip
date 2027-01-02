@@ -43,16 +43,25 @@
     </nav>
 
     <div class="container">
-      <br>
-      <h1>Weather</h1>
-      <h2>Current conditions</h2>
-      <div id="ww_7feaddb5e01e7" v='1.3' loc='auto' a='{"t":"horizontal","lang":"en","sl_lpl":1,"ids":[],"font":"Arial","sl_ics":"one_a","sl_sot":"fahrenheit","cl_bkg":"#FFFFFF00","cl_font":"rgba(255,255,255,1)","cl_cloud":"#d4d4d4","cl_persp":"#2196F3","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722","ck":"4U9Vqlwi","el_whr":3}'>Weather Data Source: <a href="https://wetterlabs.de/wetter_deutschland/30_tage/" id="ww_7feaddb5e01e7_u" target="_blank">wetterlang.de</a></div><script async src="https://app5.weatherwidget.org/js/?id=ww_7feaddb5e01e7"></script>
+      <div class="row">
+        <div class="col">
+          <br>
+          <h1>Weather</h1>
+          <h2>Current conditions:</h2>
+        </div>
+        <div class="col">
+          <br>
+          <br>
+          <div id="ww_7feaddb5e01e7" v='1.3' loc='auto' a='{"t":"horizontal","lang":"en","sl_lpl":1,"ids":[],"font":"Arial","sl_ics":"one_a","sl_sot":"fahrenheit","cl_bkg":"#FFFFFF00","cl_font":"rgba(255,255,255,1)","cl_cloud":"#d4d4d4","cl_persp":"#2196F3","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722","ck":"4U9Vqlwi","el_whr":3}'>Weather Data Source: <a href="https://wetterlabs.de/wetter_deutschland/30_tage/" id="ww_7feaddb5e01e7_u" target="_blank">wetterlang.de</a></div><script async src="https://app5.weatherwidget.org/js/?id=ww_7feaddb5e01e7"></script>
+        </div>
+      </div>
+      <hr>    
     </div>
     <br>
     <br>
-    <h2>Extended Forcast</h2>
-    <div class="container m-auto">
-    <iframe src="https://cdnres.willyweather.com/widget/loadView.html?id=161201" frameborder="0" style="max-width: 700px; min-width: 300px;" height="520" scrolling="no"></iframe>
+    <div class="container">
+      <h2>Extended Forcast</h2>
+      <iframe class="position-relative start-50 translate-middle-x" src="https://cdnres.willyweather.com/widget/loadView.html?id=161201" frameborder="0" style="max-width: 700px; min-width: 300px;" height="520" scrolling="no"></iframe>
     </div>
     <!--<div class="container d-flex flex-wrap justify-content-evenly gap-3">
       <div class="justify-items-center flex-fill p-3">
@@ -81,7 +90,9 @@
       </div>
     </div>-->
     <br>
-    <iframe class="container min-vw-100" height="450" src="https://embed.windy.com/embed.html?type=map&location=coordinates&metricRain=in&metricTemp=°F&metricWind=mph&zoom=3&overlay=wind&product=ecmwf&level=surface&lat=28.922&lon=-81.211&detailLat=41.725&detailLon=-81.239&detail=true" frameborder="0"></iframe>
+    <h2>Radar</h2>
+    <br>
+    <iframe class="container-fluid" height="450" src="https://embed.windy.com/embed.html?type=map&location=coordinates&metricRain=in&metricTemp=°F&metricWind=mph&zoom=3&overlay=wind&product=ecmwf&level=surface&lat=28.922&lon=-81.211&detailLat=41.725&detailLon=-81.239&detail=true" frameborder="0"></iframe>
     <br>
     <br>
     <div class="container">
